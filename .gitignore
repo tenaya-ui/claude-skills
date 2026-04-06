@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+node_modules/
+dist/
+build/
+*.tmp
+
+# Platform-specific binaries (users install via /gstack-upgrade)
+**/bin/*.exe
+**/dist/*.exe
+**/bin/gstack-global-discover
+**/bin/gstack
+**/dist/browse
+**/dist/find-browse

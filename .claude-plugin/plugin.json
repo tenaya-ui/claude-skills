@@ -1,0 +1,6 @@
+{
+  "name": "tenaya-skills",
+  "version": "1.0.0",
+  "description": "Tenaya's curated Claude Code skills: 48 workflow, QA, review, and shipping tools combining WakeWell engineering commands with the gstack/ruflo skill ecosystem.",
+  "author": "Tenaya Rubira"
+}
